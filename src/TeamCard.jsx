@@ -16,12 +16,12 @@ function TeamCard({ school, name, city, state }) {
       <h3 style={{ margin: "0 0 6px 0", color: "#1a3a6e" }}>{school}</h3>
 
       {/* Mascot */}
-      <p style={{ margin: "4px 0" }}>
+      <p style={{ margin: "4px 0", color: "#213547" }}>
         <strong>Mascot:</strong> {name}
       </p>
 
       {/* Location */}
-      <p style={{ margin: "4px 0" }}>
+      <p style={{ margin: "4px 0", color: "#213547" }}>
         <strong>Location:</strong> {city}, {state}
       </p>
     </div>
